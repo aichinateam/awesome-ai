@@ -54,3 +54,4 @@
 [awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience)  
 [awesome-python-in-education](https://github.com/quobit/awesome-python-in-education)  
 [Awesome Robotics](https://github.com/ahundt/awesome-robotics)  
+[Awesome Embodied AI（具身智能）](https://github.com/fendouai/awesome-embodied-ai)
